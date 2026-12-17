@@ -1,0 +1,1 @@
+Write a Runlet program. Input is a chronological list of check-in and check-out events. Each has a string badge and an action equal to "in" or "out". Return the badges currently inside, sorted in ascending order. The last event for each badge determines its state, even for repeated arrivals or departures.

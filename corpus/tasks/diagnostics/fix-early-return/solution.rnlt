@@ -1,0 +1,2 @@
+ordered = list.sort(input)
+return null if list.length(ordered) == 0 else { earliest: ordered[0], latest: ordered[-1] }

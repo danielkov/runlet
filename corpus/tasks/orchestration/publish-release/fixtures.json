@@ -1,0 +1,62 @@
+[
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "job42": {
+            "version": "1.2",
+            "digest": "abcd"
+          }
+        },
+        "store": {
+          "release/1.1": "f310",
+          "current": "1.1"
+        }
+      },
+      "build": "job42"
+    },
+    "expected": {
+      "release/1.1": "f310",
+      "release/1.2": "abcd",
+      "current": "1.2"
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "demo": {
+            "version": "0.1",
+            "digest": "459f"
+          }
+        }
+      },
+      "build": "demo"
+    },
+    "expected": {
+      "release/0.1": "459f",
+      "current": "0.1"
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "rc": {
+            "version": "rc",
+            "digest": "bc42"
+          }
+        },
+        "store": {
+          "release/rc": "bc42",
+          "current": "rc"
+        }
+      },
+      "build": "rc"
+    },
+    "expected": {
+      "release/rc": "bc42",
+      "current": "rc"
+    }
+  }
+]

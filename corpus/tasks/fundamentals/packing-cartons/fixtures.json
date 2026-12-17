@@ -1,0 +1,32 @@
+[
+  {
+    "input": {
+      "items": 13,
+      "capacity": 6
+    },
+    "expected": {
+      "cartons": 3,
+      "spare": 5
+    }
+  },
+  {
+    "input": {
+      "items": 12,
+      "capacity": 6
+    },
+    "expected": {
+      "cartons": 2,
+      "spare": 0
+    }
+  },
+  {
+    "input": {
+      "items": 0,
+      "capacity": 6
+    },
+    "expected": {
+      "cartons": 0,
+      "spare": 0
+    }
+  }
+]

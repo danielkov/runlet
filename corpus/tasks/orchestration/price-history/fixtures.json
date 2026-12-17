@@ -1,0 +1,82 @@
+[
+  {
+    "input": {
+      "mock": {
+        "records": {},
+        "store": {
+          "A": 40,
+          "B": 60
+        }
+      },
+      "changes": [
+        {
+          "sku": "A",
+          "cents": 42
+        },
+        {
+          "sku": "C",
+          "cents": 0
+        },
+        {
+          "sku": "A",
+          "cents": 43
+        }
+      ]
+    },
+    "expected": {
+      "previous": [
+        40,
+        null,
+        42
+      ],
+      "prices": {
+        "A": 43,
+        "B": 60,
+        "C": 0
+      }
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {},
+        "store": {
+          "A": 3
+        }
+      },
+      "changes": []
+    },
+    "expected": {
+      "previous": [],
+      "prices": {
+        "A": 3
+      }
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {}
+      },
+      "changes": [
+        {
+          "sku": "a",
+          "cents": 0
+        },
+        {
+          "sku": "a",
+          "cents": 1
+        }
+      ]
+    },
+    "expected": {
+      "previous": [
+        null,
+        0
+      ],
+      "prices": {
+        "a": 1
+      }
+    }
+  }
+]

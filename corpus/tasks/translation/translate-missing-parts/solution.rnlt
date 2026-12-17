@@ -1,0 +1,14 @@
+stock = fold counts = {} for part in input.delivered {
+    n = counts[part] if part in counts else 0
+    return counts + { [part]: n + 1 }
+}
+result = fold state = { left: stock, missing: [] } for part in input.required {
+    n = state.left[part] if part in state.left else 0
+    next = if n > 0 {
+        return state + { left: state.left + { [part]: n - 1 } }
+    } else {
+        return state + { missing: state.missing + [part] }
+    }
+    return next
+}
+return result.missing

@@ -1,0 +1,6 @@
+exported = fold state = { rows: [], resume: "" } for i in list.range(0, input.limit) {
+    break state if state.resume == null
+    page = api.scan(state.resume)
+    return { rows: state.rows + page.items, resume: page.next }
+}
+return exported

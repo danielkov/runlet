@@ -1,0 +1,7 @@
+per_message = for message in input {
+    return regex.find_all(message, "PR-[0-9]+")
+}
+refs = fold acc = [] for matches in per_message {
+    return acc + matches
+}
+return refs

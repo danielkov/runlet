@@ -1,0 +1,46 @@
+[
+  {
+    "input": {
+      "stations": [
+        {
+          "id": "b",
+          "name": "Bank"
+        },
+        {
+          "id": "w",
+          "name": "Wharf"
+        }
+      ],
+      "route": [
+        "w",
+        "x",
+        "b",
+        "w"
+      ]
+    },
+    "expected": [
+      "Wharf",
+      "?",
+      "Bank",
+      "Wharf"
+    ]
+  },
+  {
+    "input": {
+      "stations": [],
+      "route": [
+        "a"
+      ]
+    },
+    "expected": [
+      "?"
+    ]
+  },
+  {
+    "input": {
+      "stations": [],
+      "route": []
+    },
+    "expected": []
+  }
+]

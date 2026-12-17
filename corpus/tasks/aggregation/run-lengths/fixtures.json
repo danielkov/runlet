@@ -1,0 +1,41 @@
+[
+  {
+    "input": [
+      "x",
+      "x",
+      "z",
+      "x"
+    ],
+    "expected": [
+      {
+        "value": "x",
+        "count": 2
+      },
+      {
+        "value": "z",
+        "count": 1
+      },
+      {
+        "value": "x",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "input": [
+      "",
+      "",
+      ""
+    ],
+    "expected": [
+      {
+        "value": "",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "input": [],
+    "expected": []
+  }
+]

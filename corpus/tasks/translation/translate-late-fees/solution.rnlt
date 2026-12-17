@@ -1,0 +1,6 @@
+total = fold cents = 0 for days in input.days_late {
+    skip if days <= input.grace
+    weeks = number.ceil((days - input.grace) / 7)
+    return cents + weeks * input.cents_per_week
+}
+return total

@@ -1,0 +1,8 @@
+records = for row in input.rows {
+    record = fold fields = {} for i in list.range(0, list.length(input.headers)) {
+        break fields if i >= list.length(row)
+        return fields + { [input.headers[i]]: row[i] }
+    }
+    return record
+}
+return records

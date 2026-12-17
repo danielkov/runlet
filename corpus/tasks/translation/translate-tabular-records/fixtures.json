@@ -1,0 +1,6 @@
+[
+  {"input": {"headers": ["sku", "units"], "rows": [["a", 2], ["b"], ["c", 0, true]]}, "expected": [{"sku": "a", "units": 2}, {"sku": "b"}, {"sku": "c", "units": 0}]},
+  {"input": {"headers": ["x", "x"], "rows": [[1, 2], [false], []]}, "expected": [{"x": 2}, {"x": false}, {}]},
+  {"input": {"headers": [], "rows": [["x"]]}, "expected": [{}]},
+  {"input": {"headers": ["value"], "rows": []}, "expected": []}
+]

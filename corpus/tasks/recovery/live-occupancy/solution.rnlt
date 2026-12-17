@@ -1,0 +1,7 @@
+reading = boundary retry 2 {
+    live = api.get(input.site)
+    return { source: "live", count: live }
+} catch err {
+    return { source: "cache", count: input.cached } if err.code == "BUSY" else null
+}
+return reading

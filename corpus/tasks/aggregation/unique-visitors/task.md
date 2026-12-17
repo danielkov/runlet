@@ -1,0 +1,1 @@
+Write a Runlet program. Input is a list of page views with string fields path and visitor. Return an object mapping each path to its number of distinct visitors. Match both strings exactly and count the same visitor independently on different paths.

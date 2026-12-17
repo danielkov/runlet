@@ -1,0 +1,46 @@
+[
+  {
+    "input": [
+      "true",
+      "bad",
+      "[2]"
+    ],
+    "expected": [
+      {
+        "ok": true,
+        "value": true
+      },
+      {
+        "ok": false
+      },
+      {
+        "ok": true,
+        "value": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "input": [
+      "null",
+      "{\"x\":0}"
+    ],
+    "expected": [
+      {
+        "ok": true,
+        "value": null
+      },
+      {
+        "ok": true,
+        "value": {
+          "x": 0
+        }
+      }
+    ]
+  },
+  {
+    "input": [],
+    "expected": []
+  }
+]

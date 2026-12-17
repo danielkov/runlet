@@ -1,0 +1,26 @@
+[
+  {
+    "input": "000000",
+    "expected": false
+  },
+  {
+    "input": "000001",
+    "expected": true
+  },
+  {
+    "input": "12345",
+    "expected": false
+  },
+  {
+    "input": "2345678",
+    "expected": false
+  },
+  {
+    "input": "a34567",
+    "expected": false
+  },
+  {
+    "input": "１２３４５６",
+    "expected": false
+  }
+]

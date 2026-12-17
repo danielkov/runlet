@@ -1,0 +1,8 @@
+records = for row in input {
+    fields = for value in row {
+        escaped = text.replace(value, "\"", "\"\"")
+        return "\"" + escaped + "\""
+    }
+    return text.join(fields, ",")
+}
+return text.join(records, "\r\n")

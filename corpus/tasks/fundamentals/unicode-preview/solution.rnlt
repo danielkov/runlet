@@ -1,0 +1,7 @@
+title = input.title
+preview = if text.length(title) > input.width {
+    return text.slice(title, 0, input.width - 1) + "…"
+} else {
+    return title
+}
+return preview

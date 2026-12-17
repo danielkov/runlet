@@ -1,0 +1,31 @@
+[
+  {
+    "input": 16,
+    "expected": [
+      15,
+      10,
+      5,
+      0
+    ]
+  },
+  {
+    "input": 0,
+    "expected": [
+      0
+    ]
+  },
+  {
+    "input": 10,
+    "expected": [
+      10,
+      5,
+      0
+    ]
+  },
+  {
+    "input": 4,
+    "expected": [
+      0
+    ]
+  }
+]

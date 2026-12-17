@@ -1,0 +1,30 @@
+[
+  {
+    "input": {
+      "title": "🎻東京公演",
+      "width": 4
+    },
+    "expected": "🎻東京…"
+  },
+  {
+    "input": {
+      "title": "東京",
+      "width": 2
+    },
+    "expected": "東京"
+  },
+  {
+    "input": {
+      "title": "hello",
+      "width": 1
+    },
+    "expected": "…"
+  },
+  {
+    "input": {
+      "title": "",
+      "width": 1
+    },
+    "expected": ""
+  }
+]

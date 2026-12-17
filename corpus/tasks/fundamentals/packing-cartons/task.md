@@ -1,0 +1,1 @@
+Write a Runlet program. Input has a nonnegative integer items and a positive integer capacity. Each carton holds at most capacity items. Return an object with the minimum number of cartons required (cartons) and the number of empty spaces left in them (spare).

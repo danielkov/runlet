@@ -1,0 +1,6 @@
+[
+  {"input": {"required": ["P", "Q", "P", "P"], "delivered": ["P", "R"]}, "expected": ["Q", "P", "P"]},
+  {"input": {"required": ["B", "B"], "delivered": ["B", "B", "B"]}, "expected": []},
+  {"input": {"required": ["K", "N"], "delivered": []}, "expected": ["K", "N"]},
+  {"input": {"required": [], "delivered": ["Z"]}, "expected": []}
+]

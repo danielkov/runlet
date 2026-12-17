@@ -1,0 +1,80 @@
+[
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "a": {
+            "stock": 1,
+            "unit": 4,
+            "delivery": 0
+          },
+          "b": {
+            "stock": 2,
+            "unit": 10,
+            "delivery": 4
+          },
+          "c": {
+            "stock": 7,
+            "unit": 8,
+            "delivery": 9
+          }
+        }
+      },
+      "suppliers": [
+        "a",
+        "b",
+        "c"
+      ],
+      "quantity": 2
+    },
+    "expected": {
+      "supplier": "b",
+      "cents": 24
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "z": {
+            "stock": 2,
+            "unit": 3,
+            "delivery": 4
+          },
+          "a": {
+            "stock": 2,
+            "unit": 5,
+            "delivery": 0
+          }
+        }
+      },
+      "suppliers": [
+        "z",
+        "a"
+      ],
+      "quantity": 2
+    },
+    "expected": {
+      "supplier": "z",
+      "cents": 10
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "a": {
+            "stock": 0,
+            "unit": 5,
+            "delivery": 0
+          }
+        }
+      },
+      "suppliers": [
+        "a"
+      ],
+      "quantity": 1
+    },
+    "expected": null
+  }
+]

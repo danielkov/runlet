@@ -1,0 +1,6 @@
+[
+  {"input": {"bins": ["A", "B", "C"], "picks": [3, 1, 1, 0, -1, 5]}, "expected": {"C": 1, "A": 2}},
+  {"input": {"bins": ["D", "D"], "picks": [1, 2]}, "expected": {"D": 2}},
+  {"input": {"bins": [], "picks": [1]}, "expected": {}},
+  {"input": {"bins": ["E"], "picks": []}, "expected": {}}
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "input": [
+      {
+        "a": 1,
+        "b": 2
+      },
+      {
+        "a": 3
+      }
+    ],
+    "expected": {
+      "a": 3,
+      "b": 2
+    }
+  },
+  {
+    "input": [
+      {
+        "name": "x",
+        "log": {
+          "level": 2
+        }
+      },
+      {
+        "name": null,
+        "log": {
+          "dest": "out"
+        }
+      }
+    ],
+    "expected": {
+      "name": null,
+      "log": {
+        "dest": "out"
+      }
+    }
+  },
+  {
+    "input": [],
+    "expected": {}
+  }
+]

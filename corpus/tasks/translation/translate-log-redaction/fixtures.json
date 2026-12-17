@@ -1,0 +1,6 @@
+[
+  {"input": ["acct=007: moved to acct=81", "no match"], "expected": ["acct=***: moved to acct=***", "no match"]},
+  {"input": ["ACCT=31 acct= acct=１２", ""], "expected": ["ACCT=31 acct= acct=１２", ""]},
+  {"input": ["acct=0x3"], "expected": ["acct=***x3"]},
+  {"input": [], "expected": []}
+]

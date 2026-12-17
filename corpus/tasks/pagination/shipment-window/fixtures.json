@@ -1,0 +1,61 @@
+[
+  {
+    "input": {
+      "mock": {
+        "pages": [
+          [
+            "A"
+          ],
+          [],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "D",
+            "E"
+          ],
+          [
+            "F"
+          ]
+        ]
+      },
+      "offset": 1,
+      "count": 3
+    },
+    "expected": [
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  {
+    "input": {
+      "mock": {
+        "pages": [
+          [
+            "G"
+          ]
+        ]
+      },
+      "offset": 3,
+      "count": 1
+    },
+    "expected": []
+  },
+  {
+    "input": {
+      "mock": {
+        "pages": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "offset": 1,
+      "count": 0
+    },
+    "expected": []
+  }
+]

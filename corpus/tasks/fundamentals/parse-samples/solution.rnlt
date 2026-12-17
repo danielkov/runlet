@@ -1,0 +1,9 @@
+rows = for line in input {
+    parsed = boundary {
+        return { ok: true, value: json.parse(line) }
+    } catch err {
+        return { ok: false }
+    }
+    return parsed
+}
+return rows

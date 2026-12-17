@@ -1,0 +1,7 @@
+names = fold index = {} for station in input.stations {
+    return index + { [station.id]: station.name }
+}
+stops = for id in input.route {
+    return names[id] if id in names else "?"
+}
+return stops

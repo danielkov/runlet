@@ -1,0 +1,71 @@
+[
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "A": {
+            "start": 10,
+            "end": 60
+          },
+          "B": {
+            "start": 5,
+            "end": 47
+          },
+          "C": {
+            "start": 25,
+            "end": 50
+          }
+        }
+      },
+      "teams": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "expected": {
+      "start": 25,
+      "end": 47
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "A": {
+            "start": 0,
+            "end": 12
+          },
+          "B": {
+            "start": 12,
+            "end": 18
+          }
+        }
+      },
+      "teams": [
+        "B",
+        "A"
+      ]
+    },
+    "expected": null
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "Z": {
+            "start": 30,
+            "end": 42
+          }
+        }
+      },
+      "teams": [
+        "Z"
+      ]
+    },
+    "expected": {
+      "start": 30,
+      "end": 42
+    }
+  }
+]

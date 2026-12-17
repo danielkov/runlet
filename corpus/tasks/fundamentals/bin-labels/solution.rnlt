@@ -1,0 +1,11 @@
+labels = for c in input {
+    label = if c < 0 {
+        return "frozen"
+    } else if c <= 4 {
+        return "chilled"
+    } else {
+        return "ambient"
+    }
+    return label
+}
+return labels

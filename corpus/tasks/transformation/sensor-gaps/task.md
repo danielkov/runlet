@@ -1,0 +1,1 @@
+Write a Runlet program. Input has a chronological list of RFC 3339 timestamp strings named times and a threshold in milliseconds named max_ms. Return each timestamp whose gap from the preceding timestamp strictly exceeds the threshold.

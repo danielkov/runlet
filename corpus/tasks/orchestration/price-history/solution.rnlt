@@ -1,0 +1,8 @@
+previous = fold history = [] for change in input.changes {
+    old = store.put(change.sku, change.cents)
+    return history + [old]
+}
+prices = after previous {
+    return store.snapshot()
+}
+return { previous, prices }

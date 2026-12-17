@@ -1,0 +1,26 @@
+[
+  {
+    "input": "a/b/c",
+    "expected": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "input": "/root//home/",
+    "expected": [
+      "",
+      "root",
+      "",
+      "home",
+      ""
+    ]
+  },
+  {
+    "input": "file",
+    "expected": [
+      "file"
+    ]
+  }
+]

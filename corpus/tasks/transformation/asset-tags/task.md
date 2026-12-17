@@ -1,0 +1,1 @@
+Write a Runlet program. Input is a list of asset tag strings. Accept only tags made of exactly three uppercase ASCII letters, a hyphen and four ASCII digits. Return one object per accepted tag containing the letters as site and the digits as a string named serial. Preserve order, duplicates and leading zeroes.

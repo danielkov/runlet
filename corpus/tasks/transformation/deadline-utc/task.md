@@ -1,0 +1,1 @@
+Write a Runlet program. Input is a list of events with an RFC 3339 timestamp start and a nonnegative integer duration_minutes. Return the end of each event as a UTC RFC 3339 timestamp in input order, using Z for UTC. Inputs have whole-second precision.

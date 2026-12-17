@@ -1,0 +1,3 @@
+display = input.display if "display" in input else null
+name = text.trim(display) if display != null else ""
+return name if name != "" else input.username

@@ -1,0 +1,14 @@
+[
+  {
+    "input": "  A42-B  ",
+    "expected": "a42-b"
+  },
+  {
+    "input": "X y Z",
+    "expected": "x y z"
+  },
+  {
+    "input": "  \t",
+    "expected": ""
+  }
+]

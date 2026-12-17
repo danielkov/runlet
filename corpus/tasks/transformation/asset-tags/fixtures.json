@@ -1,0 +1,38 @@
+[
+  {
+    "input": [
+      "NYC-0007",
+      "xxNYC-0007",
+      "AMS-1024",
+      "NYC-0007"
+    ],
+    "expected": [
+      {
+        "site": "NYC",
+        "serial": "0007"
+      },
+      {
+        "site": "AMS",
+        "serial": "1024"
+      },
+      {
+        "site": "NYC",
+        "serial": "0007"
+      }
+    ]
+  },
+  {
+    "input": [
+      "nyc-0007",
+      "ABC-12345",
+      "ZZZ-001",
+      " BCD-1234",
+      "ABÉ-1234"
+    ],
+    "expected": []
+  },
+  {
+    "input": [],
+    "expected": []
+  }
+]

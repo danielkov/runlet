@@ -1,0 +1,5 @@
+missing = for permission in input.required {
+    skip if permission in input.granted
+    return permission
+}
+return missing

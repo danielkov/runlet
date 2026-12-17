@@ -1,0 +1,7 @@
+gaps = for i in list.range(1, list.length(input.times)) {
+    current = input.times[i]
+    gap = time.parse(current) - time.parse(input.times[i - 1])
+    skip if gap <= input.max_ms
+    return current
+}
+return gaps

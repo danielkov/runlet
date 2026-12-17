@@ -1,0 +1,51 @@
+[
+  {
+    "input": {
+      "students": [
+        "Ada",
+        "Bo",
+        "Cy",
+        "Di",
+        "Ef"
+      ],
+      "width": 2
+    },
+    "expected": [
+      [
+        "Ada",
+        "Bo"
+      ],
+      [
+        "Cy",
+        "Di"
+      ],
+      [
+        "Ef"
+      ]
+    ]
+  },
+  {
+    "input": {
+      "students": [],
+      "width": 4
+    },
+    "expected": []
+  },
+  {
+    "input": {
+      "students": [
+        "A",
+        "B"
+      ],
+      "width": 1
+    },
+    "expected": [
+      [
+        "A"
+      ],
+      [
+        "B"
+      ]
+    ]
+  }
+]

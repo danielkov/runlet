@@ -1,0 +1,12 @@
+audiences = fold seen = {} for view in input {
+    path = view.path
+    visitors = seen[path] if path in seen else {}
+    return seen + { [path]: visitors + { [view.visitor]: true } }
+}
+counts = fold totals = {} for page in audiences {
+    count = fold n = 0 for visitor in page.value {
+        return n + 1
+    }
+    return totals + { [page.key]: count }
+}
+return counts

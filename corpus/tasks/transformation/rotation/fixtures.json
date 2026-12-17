@@ -1,0 +1,37 @@
+[
+  {
+    "input": {
+      "names": [
+        "a",
+        "b",
+        "c"
+      ],
+      "offset": 5
+    },
+    "expected": [
+      "c",
+      "a",
+      "b"
+    ]
+  },
+  {
+    "input": {
+      "names": [
+        "s",
+        "t"
+      ],
+      "offset": 2
+    },
+    "expected": [
+      "s",
+      "t"
+    ]
+  },
+  {
+    "input": {
+      "names": [],
+      "offset": 4
+    },
+    "expected": []
+  }
+]

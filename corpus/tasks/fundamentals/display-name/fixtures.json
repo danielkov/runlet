@@ -1,0 +1,29 @@
+[
+  {
+    "input": {
+      "username": "ivy",
+      "display": "    Ivy Wu  "
+    },
+    "expected": "Ivy Wu"
+  },
+  {
+    "input": {
+      "username": "Ann#4"
+    },
+    "expected": "Ann#4"
+  },
+  {
+    "input": {
+      "username": "guest",
+      "display": null
+    },
+    "expected": "guest"
+  },
+  {
+    "input": {
+      "username": "Lee",
+      "display": " \t "
+    },
+    "expected": "Lee"
+  }
+]

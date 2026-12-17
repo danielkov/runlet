@@ -1,0 +1,1 @@
+Write a Runlet program. Input is an object with a string username and an optional display field that may be a string or null. Use the trimmed display name unless it is missing, null or blank. In those cases return the username unchanged.

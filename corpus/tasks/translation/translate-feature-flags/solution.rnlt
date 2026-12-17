@@ -1,0 +1,6 @@
+enabled = for name in input.names {
+    flag = input.overrides[name] if name in input.overrides else input.default_enabled
+    skip if not flag
+    return name
+}
+return text.join(enabled, ",")

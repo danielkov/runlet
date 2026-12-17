@@ -1,0 +1,28 @@
+[
+  {
+    "input": [
+      "PR-4, PR-28",
+      "none",
+      "fixPR-4b"
+    ],
+    "expected": [
+      "PR-4",
+      "PR-28",
+      "PR-4"
+    ]
+  },
+  {
+    "input": [
+      "PR-",
+      "pr-3",
+      "PR-007"
+    ],
+    "expected": [
+      "PR-007"
+    ]
+  },
+  {
+    "input": [],
+    "expected": []
+  }
+]

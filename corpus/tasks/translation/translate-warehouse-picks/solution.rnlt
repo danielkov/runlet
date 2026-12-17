@@ -1,0 +1,7 @@
+counts = fold totals = {} for index in input.picks {
+    skip if index < 1 or index > list.length(input.bins)
+    name = input.bins[index - 1]
+    previous = totals[name] if name in totals else 0
+    return totals + { [name]: previous + 1 }
+}
+return counts

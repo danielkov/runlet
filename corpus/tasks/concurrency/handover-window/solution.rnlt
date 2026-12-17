@@ -1,0 +1,9 @@
+slots = for team in input.teams {
+    return api.get(team)
+}
+common = fold span = slots[0] for slot in list.slice(slots, 1) {
+    start = slot.start if slot.start > span.start else span.start
+    end = slot.end if slot.end < span.end else span.end
+    return { start, end }
+}
+return common if common.start < common.end else null

@@ -1,0 +1,1 @@
+Write a Runlet program. Input is a list of deliveries in arrival order. Each has a string tracking field and a positive integer grams. Return the tracking number of the heaviest delivery. When more than one has the maximum weight, select the first to arrive. Return null for an empty list.

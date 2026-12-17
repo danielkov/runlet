@@ -1,0 +1,8 @@
+width = list.length(input[0]) if list.length(input) > 0 else 0
+columns = for i in list.range(0, width) {
+    values = for row in input {
+        return row[i]
+    }
+    return values
+}
+return columns

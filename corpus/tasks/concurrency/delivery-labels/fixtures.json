@@ -1,0 +1,79 @@
+[
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "x": {
+            "city": "Boston",
+            "postcode": "02108"
+          },
+          "y": {
+            "city": "Paris",
+            "postcode": "75001"
+          }
+        }
+      },
+      "parcels": [
+        {
+          "parcel": "P1",
+          "address": "x"
+        },
+        {
+          "parcel": "P2",
+          "address": "y"
+        },
+        {
+          "parcel": "P3",
+          "address": "x"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "parcel": "P1",
+        "destination": "02108 Boston"
+      },
+      {
+        "parcel": "P2",
+        "destination": "75001 Paris"
+      },
+      {
+        "parcel": "P3",
+        "destination": "02108 Boston"
+      }
+    ]
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {}
+      },
+      "parcels": []
+    },
+    "expected": []
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "a/b": {
+            "city": "San Diego",
+            "postcode": "92101"
+          }
+        }
+      },
+      "parcels": [
+        {
+          "parcel": "P4",
+          "address": "a/b"
+        }
+      ]
+    },
+    "expected": [
+      {
+        "parcel": "P4",
+        "destination": "92101 San Diego"
+      }
+    ]
+  }
+]

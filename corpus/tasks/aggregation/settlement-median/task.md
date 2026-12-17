@@ -1,0 +1,1 @@
+Write a Runlet program. Input is an unordered list of nonnegative integer settlement delays in days. Return the median delay, averaging the two middle delays if the count is even. Return null if there are no settlements.

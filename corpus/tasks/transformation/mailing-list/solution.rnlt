@@ -1,0 +1,6 @@
+addresses = fold seen = [] for raw in input {
+    address = text.lower(text.trim(raw))
+    skip if address == "" or address in seen
+    return seen + [address]
+}
+return addresses

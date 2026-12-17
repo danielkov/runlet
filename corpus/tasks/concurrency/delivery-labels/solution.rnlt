@@ -1,0 +1,15 @@
+addresses = fold ids = [] for row in input.parcels {
+    skip if row.address in ids
+    return ids + [row.address]
+}
+lookups = for id in addresses {
+    address = api.get(id)
+    return { id, destination: address.postcode + " " + address.city }
+}
+by_id = fold index = {} for row in lookups {
+    return index + { [row.id]: row.destination }
+}
+labels = for row in input.parcels {
+    return { parcel: row.parcel, destination: by_id[row.address] }
+}
+return labels

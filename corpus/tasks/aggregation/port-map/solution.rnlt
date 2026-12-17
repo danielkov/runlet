@@ -1,0 +1,5 @@
+services = for entry in input {
+    skip if entry.value < 1 or entry.value > 1023
+    return entry.key
+}
+return list.sort(services)

@@ -1,0 +1,29 @@
+[
+  {
+    "input": [
+      [
+        "city",
+        "venue"
+      ],
+      [
+        "Oslo",
+        "Hall \"A\", West"
+      ]
+    ],
+    "expected": "\"city\",\"venue\"\r\n\"Oslo\",\"Hall \"\"A\"\", West\""
+  },
+  {
+    "input": [
+      [
+        "",
+        " x ",
+        "a\nb"
+      ]
+    ],
+    "expected": "\"\",\" x \",\"a\nb\""
+  },
+  {
+    "input": [],
+    "expected": ""
+  }
+]

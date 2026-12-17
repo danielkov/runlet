@@ -1,0 +1,71 @@
+[
+  {
+    "input": [
+      {
+        "tracking": "B",
+        "parcels": [
+          {
+            "sku": "H",
+            "units": 1
+          },
+          {
+            "sku": "A",
+            "units": 0
+          },
+          {
+            "sku": "H",
+            "units": 2
+          }
+        ]
+      },
+      {
+        "tracking": "A",
+        "parcels": [
+          {
+            "sku": "C",
+            "units": 3
+          }
+        ]
+      }
+    ],
+    "expected": [
+      {
+        "tracking": "B",
+        "sku": "H",
+        "units": 1
+      },
+      {
+        "tracking": "B",
+        "sku": "H",
+        "units": 2
+      },
+      {
+        "tracking": "A",
+        "sku": "C",
+        "units": 3
+      }
+    ]
+  },
+  {
+    "input": [
+      {
+        "tracking": "A",
+        "parcels": []
+      },
+      {
+        "tracking": "B",
+        "parcels": [
+          {
+            "sku": "S",
+            "units": -1
+          }
+        ]
+      }
+    ],
+    "expected": []
+  },
+  {
+    "input": [],
+    "expected": []
+  }
+]

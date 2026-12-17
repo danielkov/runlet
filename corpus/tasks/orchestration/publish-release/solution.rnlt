@@ -1,0 +1,8 @@
+build = api.get(input.build)
+staged = store.put("release/" + build.version, build.digest)
+published = after staged {
+    return store.put("current", build.version)
+}
+return after published {
+    return store.snapshot()
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "u1": {
+            "name": "Jo",
+            "active": true
+          },
+          "u2": {
+            "name": "Sam",
+            "active": false
+          },
+          "u3": {
+            "name": "Ann",
+            "active": true
+          }
+        },
+        "store": {
+          "u1": "Joe",
+          "u2": "Samantha"
+        }
+      },
+      "ids": [
+        "u3",
+        "u2",
+        "u1"
+      ]
+    },
+    "expected": {
+      "refreshed": [
+        "u3",
+        "u1"
+      ],
+      "directory": {
+        "u1": "Jo",
+        "u2": "Samantha",
+        "u3": "Ann"
+      }
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {},
+        "store": {
+          "x": "Taylor"
+        }
+      },
+      "ids": []
+    },
+    "expected": {
+      "refreshed": [],
+      "directory": {
+        "x": "Taylor"
+      }
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "u": {
+            "name": "Casey",
+            "active": false
+          }
+        }
+      },
+      "ids": [
+        "u"
+      ]
+    },
+    "expected": {
+      "refreshed": [],
+      "directory": {}
+    }
+  }
+]

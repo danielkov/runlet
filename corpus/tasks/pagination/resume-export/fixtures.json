@@ -1,0 +1,69 @@
+[
+  {
+    "input": {
+      "mock": {
+        "cursors": {
+          "": {
+            "items": [
+              "a",
+              "b"
+            ],
+            "next": "v7"
+          },
+          "v7": {
+            "items": [],
+            "next": "w4"
+          },
+          "w4": {
+            "items": [
+              "c"
+            ],
+            "next": null
+          }
+        }
+      },
+      "limit": 8
+    },
+    "expected": {
+      "rows": [
+        "a",
+        "b",
+        "c"
+      ],
+      "resume": null
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "cursors": {
+          "": {
+            "items": [
+              "x"
+            ],
+            "next": "token-33"
+          }
+        }
+      },
+      "limit": 1
+    },
+    "expected": {
+      "rows": [
+        "x"
+      ],
+      "resume": "token-33"
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "cursors": {}
+      },
+      "limit": 0
+    },
+    "expected": {
+      "rows": [],
+      "resume": ""
+    }
+  }
+]

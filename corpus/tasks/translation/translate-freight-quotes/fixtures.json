@@ -1,0 +1,6 @@
+[
+  {"input": {"quotes": [{"carrier": "Rail", "cents": 140}, {"carrier": "Ship", "cents": 90}, {"carrier": "Bus", "cents": 90}], "limit": 2}, "expected": ["Ship", "Bus"]},
+  {"input": {"quotes": [{"carrier": "Bike", "cents": 0}], "limit": 0}, "expected": []},
+  {"input": {"quotes": [{"carrier": "Van", "cents": 22}], "limit": 4}, "expected": ["Van"]},
+  {"input": {"quotes": [], "limit": 1}, "expected": []}
+]

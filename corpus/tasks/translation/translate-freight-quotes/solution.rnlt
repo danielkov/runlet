@@ -1,0 +1,5 @@
+ranked = list.sort_by(input.quotes, "cents")
+carriers = for quote in list.slice(ranked, 0, input.limit) {
+    return quote.carrier
+}
+return carriers

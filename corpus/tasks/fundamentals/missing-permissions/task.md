@@ -1,0 +1,1 @@
+Write a Runlet program. Input contains required and granted lists of case-sensitive permission strings. Return the permissions that are required but not granted, in required order. Each permission appears at most once per list.

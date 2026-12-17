@@ -1,0 +1,7 @@
+quotes = for supplier in input.suppliers {
+    quote = api.get(supplier)
+    skip if quote.stock < input.quantity
+    return { supplier, cents: quote.unit * input.quantity + quote.delivery }
+}
+ranked = list.sort_by(quotes, "cents")
+return ranked[0] if list.length(ranked) > 0 else null

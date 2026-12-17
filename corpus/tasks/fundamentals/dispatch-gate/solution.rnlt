@@ -1,0 +1,3 @@
+ready = input.paid and not input.held
+has_destination = input.pickup or text.trim(input.address) != ""
+return ready and has_destination

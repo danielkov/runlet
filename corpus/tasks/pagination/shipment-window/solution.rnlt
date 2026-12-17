@@ -1,0 +1,12 @@
+window = if input.count == 0 {
+    return []
+} else {
+    first = api.page(1)
+    end = input.offset + input.count
+    rows = fold ids = first.items for n in list.range(2, first.total_pages + 1) {
+        break ids if list.length(ids) >= end
+        return ids + api.page(n).items
+    }
+    return list.slice(rows, input.offset, end)
+}
+return window

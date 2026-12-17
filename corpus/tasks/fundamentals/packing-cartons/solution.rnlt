@@ -1,0 +1,2 @@
+cartons = number.ceil(input.items / input.capacity)
+return { cartons, spare: cartons * input.capacity - input.items }

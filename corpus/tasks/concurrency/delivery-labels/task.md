@@ -1,0 +1,1 @@
+Write a Runlet program. input.parcels contains {parcel, address} pairs of string IDs. api.get(address) returns {city, postcode}. Fetch each distinct address once, concurrently. Produce one label per parcel in input order as {parcel, destination}, joining postcode and city with a space. Preserve leading zeros in postcodes.

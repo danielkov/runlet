@@ -1,0 +1,67 @@
+[
+  {
+    "input": {
+      "mock": {
+        "pages": [
+          [
+            {
+              "id": "Z",
+              "status": "open"
+            },
+            {
+              "id": "B",
+              "status": "paid"
+            }
+          ],
+          [],
+          [
+            {
+              "id": "A",
+              "status": "open"
+            },
+            {
+              "id": "C",
+              "status": "open"
+            }
+          ]
+        ]
+      }
+    },
+    "expected": [
+      "Z",
+      "A",
+      "C"
+    ]
+  },
+  {
+    "input": {
+      "mock": {
+        "pages": [
+          []
+        ]
+      }
+    },
+    "expected": []
+  },
+  {
+    "input": {
+      "mock": {
+        "pages": [
+          [
+            {
+              "id": "D",
+              "status": "paid"
+            }
+          ],
+          [
+            {
+              "id": "A",
+              "status": "void"
+            }
+          ]
+        ]
+      }
+    },
+    "expected": []
+  }
+]

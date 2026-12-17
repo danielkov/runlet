@@ -1,0 +1,1 @@
+Write a Runlet program. input.suppliers is a list of supplier IDs. api.get(id) returns {stock, unit, delivery}, all integers with prices in cents. Look up quotes independently and choose the cheapest supplier able to deliver input.quantity units. Charge delivery once per order. Break ties in favour of the first listed supplier. Return {supplier, cents}, or null if none qualify.

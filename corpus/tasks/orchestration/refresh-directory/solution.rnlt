@@ -1,0 +1,10 @@
+refreshed = for id in input.ids {
+    employee = api.get(id)
+    skip if not employee.active
+    _ = store.put(id, employee.name)
+    return id
+}
+directory = after refreshed {
+    return store.snapshot()
+}
+return { refreshed, directory }

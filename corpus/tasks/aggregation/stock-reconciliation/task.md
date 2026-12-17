@@ -1,0 +1,1 @@
+Write a Runlet program. Input contains an opening object mapping SKU strings to integer stock levels and a list of movements. Each movement has a string sku and a signed integer delta. Return the closing stock by SKU. Treat new SKUs as starting at zero, retain untouched SKUs and allow zero and negative balances.

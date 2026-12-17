@@ -1,0 +1,1 @@
+Write a Runlet program. api.page(n) takes a 1-based page number and returns {items, total_pages}. There is always a first page. Each item is an invoice with string fields id and status. Fetch the remaining pages concurrently once the page count is known. Return the IDs of all invoices with status "open", preserving page and item order, even across empty pages.

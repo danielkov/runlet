@@ -1,0 +1,66 @@
+[
+  {
+    "input": [
+      {
+        "badge": "z",
+        "action": "in"
+      },
+      {
+        "badge": "c",
+        "action": "in"
+      },
+      {
+        "badge": "c",
+        "action": "out"
+      },
+      {
+        "badge": "a",
+        "action": "in"
+      }
+    ],
+    "expected": [
+      "a",
+      "z"
+    ]
+  },
+  {
+    "input": [
+      {
+        "badge": "y",
+        "action": "out"
+      },
+      {
+        "badge": "x",
+        "action": "in"
+      },
+      {
+        "badge": "x",
+        "action": "in"
+      },
+      {
+        "badge": "x",
+        "action": "out"
+      }
+    ],
+    "expected": []
+  },
+  {
+    "input": [
+      {
+        "badge": "a",
+        "action": "out"
+      },
+      {
+        "badge": "a",
+        "action": "in"
+      }
+    ],
+    "expected": [
+      "a"
+    ]
+  },
+  {
+    "input": [],
+    "expected": []
+  }
+]

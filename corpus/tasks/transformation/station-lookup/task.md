@@ -1,0 +1,1 @@
+Write a Runlet program. Input has stations (objects with unique string id and name) and route (a list of station IDs). Return the station names along the route, substituting a question mark for unknown stations. Keep repeated stops.

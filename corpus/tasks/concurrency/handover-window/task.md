@@ -1,0 +1,1 @@
+Write a Runlet program. Find a time slot for a shift handover. input.teams is a nonempty list of team IDs. api.get(id) returns a team’s availability as {start, end} in integer minutes; end is exclusive. Read teams independently and return the common interval as {start, end} or null if the teams share no time.

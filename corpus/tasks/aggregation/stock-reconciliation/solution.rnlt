@@ -1,0 +1,6 @@
+closing = fold stock = input.opening for change in input.movements {
+    sku = change.sku
+    current = stock[sku] if sku in stock else 0
+    return stock + { [sku]: current + change.delta }
+}
+return closing

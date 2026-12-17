@@ -1,0 +1,72 @@
+[
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "east": {
+            "revision": 8
+          },
+          "west": {
+            "revision": 9
+          },
+          "local": {
+            "revision": 1
+          }
+        },
+        "failures": {
+          "east": 1
+        }
+      },
+      "mirrors": [
+        "local",
+        "east",
+        "west"
+      ],
+      "minimum": 8
+    },
+    "expected": {
+      "mirror": "east",
+      "revision": 8
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "a": {
+            "revision": 7
+          }
+        },
+        "failures": {
+          "a": 2
+        }
+      },
+      "mirrors": [
+        "a",
+        "b"
+      ],
+      "minimum": 4
+    },
+    "expected": null
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "z": {
+            "revision": 2
+          }
+        }
+      },
+      "mirrors": [
+        "y",
+        "z"
+      ],
+      "minimum": 1
+    },
+    "expected": {
+      "mirror": "z",
+      "revision": 2
+    }
+  }
+]

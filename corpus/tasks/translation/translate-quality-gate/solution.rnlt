@@ -1,0 +1,6 @@
+position = fold found = 0 for i in list.range(0, list.length(input)) {
+    break (i + 1) if not input[i].passed
+    return found
+}
+code = input[position - 1].code if position > 0 else "OK"
+return { position, code }

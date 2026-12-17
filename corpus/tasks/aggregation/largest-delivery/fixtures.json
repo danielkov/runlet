@@ -1,0 +1,32 @@
+[
+  {
+    "input": [
+      {
+        "tracking": "A",
+        "grams": 30
+      },
+      {
+        "tracking": "C",
+        "grams": 40
+      },
+      {
+        "tracking": "B",
+        "grams": 40
+      }
+    ],
+    "expected": "C"
+  },
+  {
+    "input": [
+      {
+        "tracking": "X",
+        "grams": 1
+      }
+    ],
+    "expected": "X"
+  },
+  {
+    "input": [],
+    "expected": null
+  }
+]

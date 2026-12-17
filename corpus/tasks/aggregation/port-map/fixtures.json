@@ -1,0 +1,29 @@
+[
+  {
+    "input": {
+      "ssh": 22,
+      "http": 80,
+      "dev": 8080
+    },
+    "expected": [
+      "http",
+      "ssh"
+    ]
+  },
+  {
+    "input": {
+      "bad": 0,
+      "start": 1,
+      "end": 1023,
+      "high": 1024
+    },
+    "expected": [
+      "end",
+      "start"
+    ]
+  },
+  {
+    "input": {},
+    "expected": []
+  }
+]

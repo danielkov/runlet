@@ -1,0 +1,33 @@
+[
+  {
+    "input": [],
+    "expected": []
+  },
+  {
+    "input": [
+      1024
+    ],
+    "expected": [
+      {
+        "bytes": 1024,
+        "large": false
+      }
+    ]
+  },
+  {
+    "input": [
+      1025,
+      0
+    ],
+    "expected": [
+      {
+        "bytes": 1025,
+        "large": true
+      },
+      {
+        "bytes": 0,
+        "large": false
+      }
+    ]
+  }
+]

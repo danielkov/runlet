@@ -1,0 +1,6 @@
+status = if input > 500 {
+    return "slow"
+} else {
+    return "ok"
+}
+return { ms: input, status }

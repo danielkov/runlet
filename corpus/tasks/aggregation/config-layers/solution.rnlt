@@ -1,0 +1,4 @@
+config = fold merged = {} for layer in input {
+    return merged + layer
+}
+return config

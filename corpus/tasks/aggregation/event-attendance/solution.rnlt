@@ -1,0 +1,8 @@
+inside = fold state = {} for event in input {
+    return state + { [event.badge]: event.action == "in" }
+}
+badges = for record in inside {
+    skip if not record.value
+    return record.key
+}
+return list.sort(badges)

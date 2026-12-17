@@ -1,0 +1,11 @@
+selected = fold found = [] for mirror in input.mirrors {
+    manifest = boundary retry 1 {
+        return api.get(mirror)
+    } catch err {
+        return null
+    }
+    skip if manifest == null
+    break found + [{ mirror, revision: manifest.revision }] if manifest.revision >= input.minimum
+    return found
+}
+return selected[0] if list.length(selected) > 0 else null

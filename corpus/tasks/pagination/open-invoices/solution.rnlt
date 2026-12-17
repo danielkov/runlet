@@ -1,0 +1,12 @@
+first = api.page(1)
+rest = for n in list.range(2, first.total_pages + 1) {
+    return api.page(n).items
+}
+invoices = fold rows = first.items for page in rest {
+    return rows + page
+}
+open_ids = for invoice in invoices {
+    skip if invoice.status != "open"
+    return invoice.id
+}
+return open_ids

@@ -1,0 +1,6 @@
+[
+  {"input": {"names": ["edit", "read", "export"], "default_enabled": true, "overrides": {"read": false}}, "expected": "edit,export"},
+  {"input": {"names": ["red", "blue"], "default_enabled": false, "overrides": {"blue": true, "unused": true}}, "expected": "blue"},
+  {"input": {"names": ["sync"], "default_enabled": false, "overrides": {}}, "expected": ""},
+  {"input": {"names": [], "default_enabled": true, "overrides": {}}, "expected": ""}
+]

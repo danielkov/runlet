@@ -1,0 +1,1 @@
+Write a Runlet program. Input is a list of invoices with string id and list lines. Each line has nonnegative integer quantity and unit_cents. Return an object with invoices (an ordered list of objects with id and total_cents) and grand_total_cents (sum across all invoices). An invoice without lines totals zero.

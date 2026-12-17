@@ -1,0 +1,39 @@
+[
+  {
+    "input": {
+      "capacity": 6,
+      "sizes": [
+        1,
+        5,
+        1,
+        8
+      ]
+    },
+    "expected": 2
+  },
+  {
+    "input": {
+      "capacity": 3,
+      "sizes": [
+        3
+      ]
+    },
+    "expected": null
+  },
+  {
+    "input": {
+      "capacity": 0,
+      "sizes": [
+        1
+      ]
+    },
+    "expected": 0
+  },
+  {
+    "input": {
+      "capacity": 0,
+      "sizes": []
+    },
+    "expected": null
+  }
+]

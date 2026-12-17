@@ -148,6 +148,14 @@ The main rules are deliberately compact:
 See [`examples/`](examples/) for executable programs and
 [`DESIGN.md`](DESIGN.md) for the complete language and runtime semantics.
 
+## Golden corpus
+
+Browse the [cookbook sources](corpus/tasks) or download the
+[training examples](corpus/golden-v1.jsonl). Run `cargo test --locked --test golden_corpus`
+to compile each solution without repair and compare its output to the fixtures.
+See [the corpus guide](corpus/README.md) to run the searchable cookbook locally,
+add an example or export the Hugging Face dataset.
+
 ## Embedding Runlet
 
 The Rust crate provides the parser, analyzer, schemas, canonical values,

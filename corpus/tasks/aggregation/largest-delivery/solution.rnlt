@@ -1,0 +1,5 @@
+heaviest = fold best = null for delivery in input {
+    skip if best != null and best.grams >= delivery.grams
+    return delivery
+}
+return heaviest.tracking if heaviest != null else null

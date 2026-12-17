@@ -1,0 +1,1 @@
+Write a Runlet program. Input is a list of configuration objects from lowest to highest priority. Merge them into one object. Later values replace earlier ones in their entirety, including nested objects and explicit nulls.

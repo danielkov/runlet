@@ -1,0 +1,5 @@
+ranked = list.sort_by(input.tickets, "priority.score", "desc")
+queue = for ticket in list.slice(ranked, 0, input.limit) {
+    return ticket.id
+}
+return queue

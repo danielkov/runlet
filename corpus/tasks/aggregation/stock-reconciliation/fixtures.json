@@ -1,0 +1,54 @@
+[
+  {
+    "input": {
+      "opening": {
+        "A": 4,
+        "B": 3
+      },
+      "movements": [
+        {
+          "sku": "A",
+          "delta": -1
+        },
+        {
+          "sku": "C",
+          "delta": 8
+        },
+        {
+          "sku": "A",
+          "delta": -3
+        }
+      ]
+    },
+    "expected": {
+      "A": 0,
+      "B": 3,
+      "C": 8
+    }
+  },
+  {
+    "input": {
+      "opening": {},
+      "movements": [
+        {
+          "sku": "late",
+          "delta": -5
+        }
+      ]
+    },
+    "expected": {
+      "late": -5
+    }
+  },
+  {
+    "input": {
+      "opening": {
+        "X": 1
+      },
+      "movements": []
+    },
+    "expected": {
+      "X": 1
+    }
+  }
+]

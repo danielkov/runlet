@@ -1,0 +1,1 @@
+Write a Runlet program. Input is a list of strings, each intended to contain one JSON value. Return one object per string, with ok set to true and value set to the parsed value on success, or just ok set to false on invalid JSON. Preserve order.

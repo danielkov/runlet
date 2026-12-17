@@ -1,0 +1,4 @@
+rows = for start in list.range(0, list.length(input.students), input.width) {
+    return list.slice(input.students, start, start + input.width)
+}
+return rows

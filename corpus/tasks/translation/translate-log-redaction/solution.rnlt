@@ -1,0 +1,4 @@
+lines = for line in input {
+    return regex.replace(line, "acct=[0-9]+", "acct=***")
+}
+return lines

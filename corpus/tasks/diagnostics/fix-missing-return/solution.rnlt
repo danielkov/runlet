@@ -1,0 +1,4 @@
+files = for size in input {
+    return { bytes: size, large: size > 1024 }
+}
+return files

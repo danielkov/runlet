@@ -1,0 +1,11 @@
+days = list.sort(input)
+n = list.length(days)
+middle = number.floor(n / 2)
+median = if n == 0 {
+    return null
+} else if n % 2 == 1 {
+    return days[middle]
+} else {
+    return (days[middle - 1] + days[middle]) / 2
+}
+return median

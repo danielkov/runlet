@@ -1,0 +1,18 @@
+[
+  {
+    "input": "  Ana Lee  ",
+    "expected": "Ana Lee"
+  },
+  {
+    "input": "",
+    "expected": "Guest"
+  },
+  {
+    "input": " \t\n",
+    "expected": "Guest"
+  },
+  {
+    "input": "0",
+    "expected": "0"
+  }
+]

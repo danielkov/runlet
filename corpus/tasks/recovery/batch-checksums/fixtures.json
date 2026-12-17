@@ -1,0 +1,66 @@
+[
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "prices.csv": "ef29",
+          "items.csv": "a813"
+        },
+        "failures": {
+          "prices.csv": 1,
+          "items.csv": 2
+        }
+      },
+      "files": [
+        "prices.csv",
+        "old.csv",
+        "items.csv"
+      ]
+    },
+    "expected": [
+      {
+        "file": "prices.csv",
+        "checksum": "ef29",
+        "error": null
+      },
+      {
+        "file": "old.csv",
+        "checksum": null,
+        "error": "NOT_FOUND"
+      },
+      {
+        "file": "items.csv",
+        "checksum": null,
+        "error": "BUSY"
+      }
+    ]
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {}
+      },
+      "files": []
+    },
+    "expected": []
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "log.txt": "120c"
+        }
+      },
+      "files": [
+        "log.txt"
+      ]
+    },
+    "expected": [
+      {
+        "file": "log.txt",
+        "checksum": "120c",
+        "error": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "input": [
+      {
+        "path": "/",
+        "visitor": "u1"
+      },
+      {
+        "path": "/docs",
+        "visitor": "u1"
+      },
+      {
+        "path": "/",
+        "visitor": "u2"
+      },
+      {
+        "path": "/",
+        "visitor": "u1"
+      }
+    ],
+    "expected": {
+      "/": 2,
+      "/docs": 1
+    }
+  },
+  {
+    "input": [
+      {
+        "path": "/A",
+        "visitor": "u1"
+      },
+      {
+        "path": "/a",
+        "visitor": "u1"
+      },
+      {
+        "path": "/a",
+        "visitor": "U1"
+      }
+    ],
+    "expected": {
+      "/A": 1,
+      "/a": 2
+    }
+  },
+  {
+    "input": [],
+    "expected": {}
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {"input": {"days_late": [0, 3, 4, 10, 11], "grace": 3, "cents_per_week": 25}, "expected": 100},
+  {"input": {"days_late": [7, 14], "grace": 0, "cents_per_week": 4}, "expected": 12},
+  {"input": {"days_late": [1, 2], "grace": 2, "cents_per_week": 20}, "expected": 0},
+  {"input": {"days_late": [], "grace": 1, "cents_per_week": 5}, "expected": 0}
+]

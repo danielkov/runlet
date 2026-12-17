@@ -1,0 +1,2 @@
+name = text.trim(input)
+return name if name != "" else "Guest"

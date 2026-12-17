@@ -1,0 +1,28 @@
+[
+  {
+    "input": [
+      " Bea@test.example ",
+      "",
+      "ann@test.example",
+      "bea@test.example"
+    ],
+    "expected": [
+      "bea@test.example",
+      "ann@test.example"
+    ]
+  },
+  {
+    "input": [],
+    "expected": []
+  },
+  {
+    "input": [
+      "  ",
+      "\t",
+      " A@B "
+    ],
+    "expected": [
+      "a@b"
+    ]
+  }
+]

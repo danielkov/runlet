@@ -1,0 +1,1 @@
+Write a Runlet program. Input is a shipment with boolean fields paid, held and pickup, plus a string address. Return true only if payment has cleared, the shipment is not on hold, and either the customer will collect it or the address is nonblank.

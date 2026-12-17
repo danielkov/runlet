@@ -1,0 +1,32 @@
+[
+  {
+    "input": [
+      -4,
+      2,
+      20
+    ],
+    "expected": [
+      "frozen",
+      "chilled",
+      "ambient"
+    ]
+  },
+  {
+    "input": [
+      -1,
+      0,
+      4,
+      5
+    ],
+    "expected": [
+      "frozen",
+      "chilled",
+      "chilled",
+      "ambient"
+    ]
+  },
+  {
+    "input": [],
+    "expected": []
+  }
+]

@@ -1,0 +1,1 @@
+Write a Runlet program. Input has an integer capacity and a list of nonnegative integer sizes. Pack the sizes in order. Return the zero-based index of the first item that would exceed capacity, or null if they all fit.

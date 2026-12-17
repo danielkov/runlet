@@ -1,0 +1,1 @@
+Write a Runlet program. Input contains a string title and a positive integer width. Return the title unchanged if it fits. Otherwise truncate it and append a single ellipsis (…), counting the ellipsis as part of the width. Measure width in Unicode scalar values.

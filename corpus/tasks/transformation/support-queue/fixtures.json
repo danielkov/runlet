@@ -1,0 +1,81 @@
+[
+  {
+    "input": {
+      "tickets": [
+        {
+          "id": "A",
+          "priority": {
+            "score": null
+          }
+        },
+        {
+          "id": "D",
+          "priority": {
+            "score": 3
+          }
+        },
+        {
+          "id": "B",
+          "priority": {
+            "score": 3
+          }
+        },
+        {
+          "id": "C",
+          "priority": {
+            "score": 1
+          }
+        }
+      ],
+      "limit": 2
+    },
+    "expected": [
+      "D",
+      "B"
+    ]
+  },
+  {
+    "input": {
+      "tickets": [
+        {
+          "id": "A",
+          "priority": {
+            "score": null
+          }
+        },
+        {
+          "id": "B",
+          "priority": {
+            "score": -2
+          }
+        }
+      ],
+      "limit": 5
+    },
+    "expected": [
+      "B",
+      "A"
+    ]
+  },
+  {
+    "input": {
+      "tickets": [
+        {
+          "id": "X",
+          "priority": {
+            "score": 10
+          }
+        }
+      ],
+      "limit": 0
+    },
+    "expected": []
+  },
+  {
+    "input": {
+      "tickets": [],
+      "limit": 8
+    },
+    "expected": []
+  }
+]

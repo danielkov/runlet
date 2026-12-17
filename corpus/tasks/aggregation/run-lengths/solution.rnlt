@@ -1,0 +1,11 @@
+runs = fold acc = [] for value in input {
+    n = list.length(acc)
+    last = acc[n - 1] if n > 0 else null
+    next = if last != null and last.value == value {
+        return list.slice(acc, 0, n - 1) + [{ value, count: last.count + 1 }]
+    } else {
+        return acc + [{ value, count: 1 }]
+    }
+    return next
+}
+return runs

@@ -1,0 +1,10 @@
+checksums = for file in input.files {
+    result = boundary retry 1 {
+        checksum = api.get(file)
+        return { file, checksum, error: null }
+    } catch err {
+        return { file, checksum: null, error: err.code }
+    }
+    return result
+}
+return checksums

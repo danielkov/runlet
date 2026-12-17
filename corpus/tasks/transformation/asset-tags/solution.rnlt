@@ -1,0 +1,6 @@
+assets = for tag in input {
+    match = regex.captures(tag, "^(?<site>[A-Z]{3})-(?<serial>[0-9]{4})$")
+    skip if match == null
+    return match.names
+}
+return assets

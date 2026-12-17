@@ -1,0 +1,1 @@
+Write a Runlet program. Input is a rectangular list of rows of integers, all with the same number of columns. Return its transpose: each column becomes one row in the result, in order. Return an empty list if the input has no rows or no columns.

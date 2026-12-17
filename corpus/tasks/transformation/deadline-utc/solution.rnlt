@@ -1,0 +1,5 @@
+deadlines = for event in input {
+    end_ms = time.parse(event.start) + event.duration_minutes * 60000
+    return time.format(end_ms)
+}
+return deadlines

@@ -1,0 +1,23 @@
+[
+  {
+    "input": 500,
+    "expected": {
+      "ms": 500,
+      "status": "ok"
+    }
+  },
+  {
+    "input": 501,
+    "expected": {
+      "ms": 501,
+      "status": "slow"
+    }
+  },
+  {
+    "input": 0,
+    "expected": {
+      "ms": 0,
+      "status": "ok"
+    }
+  }
+]

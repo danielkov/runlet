@@ -1,0 +1,11 @@
+rows = for shipment in input {
+    parcels = for parcel in shipment.parcels {
+        skip if parcel.units <= 0
+        return { tracking: shipment.tracking, sku: parcel.sku, units: parcel.units }
+    }
+    return parcels
+}
+manifest = fold acc = [] for batch in rows {
+    return acc + batch
+}
+return manifest

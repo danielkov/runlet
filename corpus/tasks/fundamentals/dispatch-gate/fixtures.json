@@ -1,0 +1,47 @@
+[
+  {
+    "input": {
+      "paid": true,
+      "held": false,
+      "pickup": true,
+      "address": ""
+    },
+    "expected": true
+  },
+  {
+    "input": {
+      "paid": true,
+      "held": true,
+      "pickup": true,
+      "address": "Depot"
+    },
+    "expected": false
+  },
+  {
+    "input": {
+      "paid": true,
+      "held": false,
+      "pickup": false,
+      "address": "   "
+    },
+    "expected": false
+  },
+  {
+    "input": {
+      "paid": false,
+      "held": false,
+      "pickup": false,
+      "address": "Depot"
+    },
+    "expected": false
+  },
+  {
+    "input": {
+      "paid": true,
+      "held": false,
+      "pickup": false,
+      "address": "Depot"
+    },
+    "expected": true
+  }
+]

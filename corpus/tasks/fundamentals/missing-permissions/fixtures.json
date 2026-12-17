@@ -1,0 +1,52 @@
+[
+  {
+    "input": {
+      "required": [
+        "write",
+        "read",
+        "delete"
+      ],
+      "granted": [
+        "read",
+        "manage"
+      ]
+    },
+    "expected": [
+      "write",
+      "delete"
+    ]
+  },
+  {
+    "input": {
+      "required": [],
+      "granted": [
+        "admin"
+      ]
+    },
+    "expected": []
+  },
+  {
+    "input": {
+      "required": [
+        "edit"
+      ],
+      "granted": [
+        "Edit"
+      ]
+    },
+    "expected": [
+      "edit"
+    ]
+  },
+  {
+    "input": {
+      "required": [
+        "read"
+      ],
+      "granted": [
+        "read"
+      ]
+    },
+    "expected": []
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "atrium": 0
+        },
+        "failures": {
+          "atrium": 2
+        }
+      },
+      "site": "atrium",
+      "cached": 14
+    },
+    "expected": {
+      "source": "live",
+      "count": 0
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {
+          "hall": 100
+        },
+        "failures": {
+          "hall": 3
+        }
+      },
+      "site": "hall",
+      "cached": 70
+    },
+    "expected": {
+      "source": "cache",
+      "count": 70
+    }
+  },
+  {
+    "input": {
+      "mock": {
+        "records": {}
+      },
+      "site": "old-office",
+      "cached": 300
+    },
+    "expected": null
+  }
+]

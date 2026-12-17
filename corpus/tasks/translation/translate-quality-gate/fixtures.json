@@ -1,0 +1,6 @@
+[
+  {"input": [{"passed": true, "code": "A"}, {"passed": false, "code": "B"}, {"passed": false, "code": "C"}], "expected": {"position": 2, "code": "B"}},
+  {"input": [{"passed": false, "code": "X"}], "expected": {"position": 1, "code": "X"}},
+  {"input": [{"passed": true, "code": "Y"}], "expected": {"position": 0, "code": "OK"}},
+  {"input": [], "expected": {"position": 0, "code": "OK"}}
+]

@@ -1,0 +1,6 @@
+packed = fold acc = { used: 0, overflow: null } for i in list.range(0, list.length(input.sizes)) {
+    next = acc.used + input.sizes[i]
+    break { used: acc.used, overflow: i } if next > input.capacity
+    return { used: next, overflow: null }
+}
+return packed.overflow

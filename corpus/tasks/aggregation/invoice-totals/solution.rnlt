@@ -1,0 +1,10 @@
+invoices = for invoice in input {
+    total_cents = fold subtotal = 0 for line in invoice.lines {
+        return subtotal + line.quantity * line.unit_cents
+    }
+    return { id: invoice.id, total_cents }
+}
+grand_total_cents = fold total = 0 for invoice in invoices {
+    return total + invoice.total_cents
+}
+return { invoices, grand_total_cents }

@@ -1,0 +1,78 @@
+[
+  {
+    "input": [
+      {
+        "id": "b",
+        "lines": [
+          {
+            "quantity": 3,
+            "unit_cents": 215
+          },
+          {
+            "quantity": 1,
+            "unit_cents": 29
+          }
+        ]
+      },
+      {
+        "id": "a",
+        "lines": [
+          {
+            "quantity": 2,
+            "unit_cents": 150
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "invoices": [
+        {
+          "id": "b",
+          "total_cents": 674
+        },
+        {
+          "id": "a",
+          "total_cents": 300
+        }
+      ],
+      "grand_total_cents": 974
+    }
+  },
+  {
+    "input": [
+      {
+        "id": "zero",
+        "lines": []
+      },
+      {
+        "id": "void",
+        "lines": [
+          {
+            "quantity": 0,
+            "unit_cents": 17
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "invoices": [
+        {
+          "id": "zero",
+          "total_cents": 0
+        },
+        {
+          "id": "void",
+          "total_cents": 0
+        }
+      ],
+      "grand_total_cents": 0
+    }
+  },
+  {
+    "input": [],
+    "expected": {
+      "invoices": [],
+      "grand_total_cents": 0
+    }
+  }
+]
