@@ -53,6 +53,18 @@
             "0": { "name": "punctuation.definition.string.end.runlet" }
           },
           "patterns": [{ "include": "#string-escapes" }]
+        },
+        {
+          "name": "string.quoted.backtick.runlet",
+          "begin": "`",
+          "beginCaptures": {
+            "0": { "name": "punctuation.definition.string.begin.runlet" }
+          },
+          "end": "`",
+          "endCaptures": {
+            "0": { "name": "punctuation.definition.string.end.runlet" }
+          },
+          "patterns": [{ "include": "#string-escapes" }]
         }
       ]
     },

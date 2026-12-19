@@ -1140,6 +1140,39 @@ fn single_quoted_string_literals() {
 }
 
 #[test]
+fn backticks_delimit_ordinary_strings_without_interpolation() {
+    assert_eq!(
+        eval_string(
+            r#"return {command: `printf '%s' "${HOME}" # literal
+rg 'a|b' \\path\n\`quoted\``}.command"#
+        ),
+        CanonicalValue::String(
+            "printf '%s' \"${HOME}\" # literal\nrg 'a|b' \\path\n`quoted`".into()
+        )
+    );
+    // Existing string literals keep their unknown escape semantics.
+    assert_eq!(
+        eval_string(r#"return "\`" + '\`'"#),
+        CanonicalValue::String(r"\`\`".into())
+    );
+    assert_eq!(parse(r"return `\uZZZZ`").unwrap_err()[0].code, "RL1003");
+}
+
+#[test]
+fn unterminated_strings_suggest_the_matching_delimiter() {
+    for source in [
+        "return `abc",
+        "return `abc\\",
+        "return 'abc",
+        "return \"abc",
+    ] {
+        let error = &parse(source).unwrap_err()[0];
+        assert_eq!(error.code, "RL1002");
+        parse(&format!("{source}{}", error.fixes[0].replacement)).unwrap();
+    }
+}
+
+#[test]
 fn unknown_escapes_are_kept_verbatim() {
     assert_eq!(
         eval_string(r#"return "find . \( -name x \) \1 \x00 \d \$ \.""#),

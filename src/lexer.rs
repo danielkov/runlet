@@ -205,7 +205,7 @@ impl Lexer<'_> {
                 self.push(TokenKind::GreaterEqual, start);
             }
             '>' => self.push(TokenKind::Greater, start),
-            '"' | '\'' => self.string(start, ch),
+            '"' | '\'' | '`' => self.string(start, ch),
             c if c.is_ascii_digit() => self.number(start),
             c if c == '_' || unicode_ident::is_xid_start(c) => self.ident(start),
             _ => self.diagnostics.push(
@@ -232,7 +232,7 @@ impl Lexer<'_> {
         while let Some(c) = self.bump() {
             if c == quote && !escaped {
                 let raw = &self.source[content_start..self.pos - 1];
-                match unescape(raw) {
+                match unescape(raw, quote) {
                     Ok(s) => self.push(TokenKind::String(s), start),
                     Err(invalid) => {
                         let span =
@@ -267,9 +267,17 @@ impl Lexer<'_> {
                 Phase::Parse,
                 Span::new(start, self.pos),
                 "unterminated string",
-                "add a closing double quote",
+                format!("add a closing {quote}"),
             )
-            .with_fix(Span::new(self.pos, self.pos), "\"", "close the string"),
+            .with_fix(
+                Span::new(self.pos, self.pos),
+                if escaped {
+                    format!("\\{quote}")
+                } else {
+                    quote.to_string()
+                },
+                "close the string",
+            ),
         );
     }
     fn number(&mut self, start: usize) {
@@ -367,9 +375,9 @@ struct InvalidString {
 }
 
 /// Decodes string literal contents. Defined escapes follow JSON plus `\'`;
-/// any other backslash pair and raw line feeds, carriage returns, and tabs
-/// are kept verbatim.
-fn unescape(raw: &str) -> Result<String, InvalidString> {
+/// backtick strings also allow escaping their own delimiter. Other backslash
+/// pairs and raw line feeds, carriage returns, and tabs are kept verbatim.
+fn unescape(raw: &str, quote: char) -> Result<String, InvalidString> {
     let control = |at: usize, c: char| InvalidString {
         start: at,
         end: at + 1,
@@ -403,6 +411,7 @@ fn unescape(raw: &str) -> Result<String, InvalidString> {
             '"' => '"',
             '\'' => '\'',
             '\\' => '\\',
+            '`' if quote == '`' => '`',
             '/' => '/',
             'b' => '\u{8}',
             'f' => '\u{c}',
